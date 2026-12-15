@@ -1,0 +1,18 @@
+{
+  "decoder.int8.onnx": {
+    "bytes": 130874904,
+    "sha256": "2ab93b7337a363e63764aaba1e33af3d87f5fe88cf8c76ff29d8291bc9c197bf"
+  },
+  "encoder.int8.onnx": {
+    "bytes": 29104816,
+    "sha256": "191fe6481bfa281c97a54a033a9d83ae63f5bbdedab52186de447c4013b37de2"
+  },
+  "silero_vad.onnx": {
+    "bytes": 643854,
+    "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6"
+  },
+  "tokens.txt": {
+    "bytes": 866987,
+    "sha256": "febeed8e568f92d9ca984580bc2e6b605b867dc5ba4486f9646de381b44a8226"
+  }
+}
